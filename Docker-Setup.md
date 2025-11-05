@@ -1,4 +1,4 @@
-###Containerized ROS 2 Jazzy + GUI (VNC/noVNC) — Dev Setup
+### Containerized ROS 2 Jazzy + GUI (VNC/noVNC) — Dev Setup
 
 This documents the reproducible Docker/Compose setup for our ROS 2 Jazzy development environment on an Apple Silicon (M-series) Mac. It includes RViz2, Gazebo (Harmonic), and a browser-based desktop via noVNC. Furthermore we are setting up a python environment to later work in for ROS nodes. These are developed locally using vs code and then deployed to the container.
 
