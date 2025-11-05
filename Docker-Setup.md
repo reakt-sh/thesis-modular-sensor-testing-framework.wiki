@@ -9,16 +9,16 @@ This documents the reproducible Docker/Compose setup for our ROS 2 Jazzy develop
 * Workspace mount: Host ros2_ws ↔ container /ws (two-way, live file updates)
 
 ### Repo layout
-
-``Datatrain_ws/``
-``├─ docker/``
-``│  ├─ Dockerfile``
-``│  ├─ docker-compose.yml``
-``│  └─ scripts/``
-``│     ├─ start-vnc.sh``
-``│     └─ stop-vnc.sh``
-``└─/ros2_ws/      # your host ROS workspace (bind-mounted to /ws)``
-
+<pre>
+Datatrain_ws/
+├─ docker/
+│  ├─ Dockerfile
+│  ├─ docker-compose.yml
+│  └─ scripts/
+│     ├─ start-vnc.sh
+│     └─ stop-vnc.sh
+└─ ros2_ws/      # your host ROS workspace (bind-mounted to /ws)
+</pre>
 Compose runs from Repo, if not form Datatrain_ws
 
 ### Build & run
@@ -59,22 +59,22 @@ Dev workflow (hot-reload behavior):
 * Python nodes: build once with symlinks and just re-run:
 
 
-Useful checks: ROS / Python / Gazebo
+### Useful checks: ROS / Python / Gazebo
 
 * `python3 --version`
 * `command -v gz`
 * `command -v rviz2`
 * `command -v ros2`
 
-Optional config
-	• Change virtual desktop resolution (before starting VNC):
-	• In Compose: set VNC_GEOMETRY env var (e.g., 1920x1080), or
-	• At runtime: VNC_GEOMETRY=1920x1080 start-vnc.sh
-	• Auto-set VNC password (skip manual vncpasswd):
-	• Add to docker-compose.yml:
+### Optional config:
+* Change virtual desktop resolution (before starting VNC):
+* In Compose: set VNC_GEOMETRY env var (e.g., 1920x1080), or
+* At runtime: VNC_GEOMETRY=1920x1080 start-vnc.sh
+* Auto-set VNC password (skip manual vncpasswd):
+* Add to docker-compose.yml:
 
 
 
-Troubleshooting
-	• vncpasswd: command not found → apt install -y tigervnc-tools
-	• Blank/no desktop in browser → ensure container exposes ports: 127.0.0.1:5901 and 127.0.0.1:6080, then browse http://localhost:6080/vnc.html	
+### Troubleshooting:
+* vncpasswd: command not found → apt install -y tigervnc-tools
+* Blank/no desktop in browser → ensure container exposes ports: 127.0.0.1:5901 and 127.0.0.1:6080, then browse http://localhost:6080/vnc.html	
