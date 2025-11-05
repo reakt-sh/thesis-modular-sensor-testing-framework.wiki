@@ -5,16 +5,19 @@
 Important Dates: 
 Jour fixe Montag 14:00
 
-Präsentationen: 1.12, 19.01 15:00
+### Präsentationen: 
+1.12 19.01 15:00
 
-Writing: 
+### Writing: 
 * 16.01.2026: Submission of first draft chapters — Introduction, Related Work, and Deployment
 * Setup.
 * 09.02.2026: Submission of draft for System Design and start of implementation documenta-
 * tion.
 * 02.03.2026: Submission of draft chapters — Evaluation and Results.
 * 15.03.2026 (latest): Submission of the final complete thesis draft for review and final feedback.
-Implementation: 
+
+### Implementation:
+ 
 * November: Setup deployment and create base simulation
 * December: Sensor framework integration
 * Januar: Implement data interface and logging design, prepare analysis and evaluation (A &E)
