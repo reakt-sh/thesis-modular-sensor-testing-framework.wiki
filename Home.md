@@ -23,7 +23,6 @@ Implementation:
 ---
 ## Quick Links
 - [[Docker Setup]]
-- [[ToDo List and Dates]]
 - [[Tech Stack & Deployment Architecture|Tech-Stack-&-Deployment-Architecture]]
 - [[Proposal Plan|Proposal Plan]] 
 - [[literature-review|Literature Review]]
