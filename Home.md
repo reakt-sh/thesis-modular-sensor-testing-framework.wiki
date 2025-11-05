@@ -4,6 +4,7 @@
 ## Welcome to my research project wiki!
 ---
 ## Quick Links
+- [[Docker Setup]]
 - [[ToDo List and Dates]]
 - [[Tech Stack & Deployment Architecture|Tech-Stack-&-Deployment-Architecture]]
 - [[Proposal Plan|Proposal Plan]] 
