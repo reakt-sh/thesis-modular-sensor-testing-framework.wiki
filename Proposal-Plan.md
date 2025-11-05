@@ -174,4 +174,4 @@ The debugging and evaluation setup will include:
 This approach emphasizes modularity, traceability, and simplicity, providing a foundation
 for future extensions.
 
-# 2. Schedule: See proposal and home page
+# 2. Schedule: [[Home]]
