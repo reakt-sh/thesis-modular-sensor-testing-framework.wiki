@@ -25,57 +25,46 @@ Compose runs from Repo, if not form Datatrain_ws
 
 From the repo root:
 
-1. build image
-`docker compose -f Datatrain_ws/docker/docker-compose.yml build`
+1. build image: `docker compose -f Datatrain_ws/docker/docker-compose.yml build`
 
-2. start container (detached)
-`docker compose -f Datatrain_ws/docker/docker-compose.yml up -d`
+2. start container (detached): `docker compose -f Datatrain_ws/docker/docker-compose.yml up -d`
 
-3. open a shell inside
-`docker compose -f Datatrain_ws/docker/docker-compose.yml exec sim bash`
-***
+3. open a shell inside: `docker compose -f Datatrain_ws/docker/docker-compose.yml exec sim bash`
 
 
-⚠️ First-time only: set your VNC password
+### ⚠️ First-time only: set your VNC password
 
 You must set a VNC password once before using the start script in a fresh container:
 
-vncpasswd set password (6+ chars)
+1. vncpasswd set password (6+ chars)
+2. After the password is set, you can use the helper scripts every time.
+3. Start/stop the GUI desktop
+4. Inside the container:
+5. start-vnc.sh   # starts VNC on :1 and noVNC on :6080
+6. open http://localhost:6080 in your browser and log in with the VNC password
+7. later, to stop:
+8. stop-vnc.sh
 
-After the password is set, you can use the helper scripts every time.
-
-Start/stop the GUI desktop
-
-Inside the container:
-
-start-vnc.sh   # starts VNC on :1 and noVNC on :6080
-# open http://localhost:6080 in your browser and log in with the VNC password
-
-# later, to stop:
-stop-vnc.sh
-
-Launch GUI apps (inside the VNC desktop)
+### Launch GUI apps (inside the VNC desktop)
 
 Open the Terminal in the VNC desktop and run:
 
-rviz2
-gz sim
+1. `rviz2`
+2. `gz sim`
 
 
-Dev workflow (hot-reload behavior)
-	• Everything under ros2_ws/ on the host is bind-mounted to /ws in the container.
-	• Edits on the host appear immediately in the container (and vice versa).
-	• Python nodes: build once with symlinks and just re-run:
+Dev workflow (hot-reload behavior):
+* Everything under ros2_ws/ on the host is bind-mounted to /ws in the container.
+* Edits on the host appear immediately in the container (and vice versa).
+* Python nodes: build once with symlinks and just re-run:
 
 
-Useful checks
+Useful checks: ROS / Python / Gazebo
 
-# ROS / Python / Gazebo
-
-python3 --version
-command -v gz 
-command -v rviz2
-command -v ros2
+* `python3 --version`
+* `command -v gz`
+* `command -v rviz2`
+* `command -v ros2`
 
 Optional config
 	• Change virtual desktop resolution (before starting VNC):
