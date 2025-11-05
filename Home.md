@@ -27,7 +27,7 @@ Jour fixe Montag 14:00
 ## Quick Links
 - [[Docker Setup]]
 - [[Tech Stack & Deployment Architecture|Tech-Stack-&-Deployment-Architecture]]
-- [[Proposal Plan|Proposal Plan]] 
+- [[Proposal|Proposal]] 
 - [[literature-review|Literature Review]]
 - [[SIL  Umgebung fuer Datatrain |SIL--Umgebung-fuer-Datatrain]]
 ---
