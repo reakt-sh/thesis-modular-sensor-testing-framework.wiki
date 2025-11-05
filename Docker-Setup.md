@@ -2,22 +2,22 @@
 
 This documents the reproducible Docker/Compose setup for our ROS 2 Jazzy development environment on an Apple Silicon (M-series) Mac. It includes RViz2, Gazebo (Harmonic), and a browser-based desktop via noVNC. Furthermore we are setting up a python environment to later work in for ROS nodes. These are developed locally using vs code and then deployed to the container.
 
-# Overview
+### Overview
 • Base image: ros:jazzy-ros-base (multi-arch, runs natively on arm64/M-series)
 • Add-ons via apt: ros-jazzy-desktop-full, Gazebo Harmonic (gz), ROS↔Gazebo bridge (ros-jazzy-ros-gz)
 • GUI: Xfce + TigerVNC + noVNC (open in browser at http://localhost:6080)
 • Workspace mount: Host ros2_ws ↔ container /ws (two-way, live file updates)
 
-Repo layout
+### ````Repo layout
 
-Datatrain_ws/
-├─ docker/
-│  ├─ Dockerfile
-│  ├─ docker-compose.yml
-│  └─ scripts/
-│     ├─ start-vnc.sh
-│     └─ stop-vnc.sh
-└─/ros2_ws/      # your host ROS workspace (bind-mounted to /ws)
+``Datatrain_ws/``
+``├─ docker/``
+``│  ├─ Dockerfile``
+``│  ├─ docker-compose.yml``
+``│  └─ scripts/``
+``│     ├─ start-vnc.sh``
+``│     └─ stop-vnc.sh``
+``└─/ros2_ws/      # your host ROS workspace (bind-mounted to /ws)``
 
 Compose runs from Repo, if not form Datatrain_ws
 
