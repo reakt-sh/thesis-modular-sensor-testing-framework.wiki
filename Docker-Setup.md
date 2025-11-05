@@ -3,12 +3,12 @@
 This documents the reproducible Docker/Compose setup for our ROS 2 Jazzy development environment on an Apple Silicon (M-series) Mac. It includes RViz2, Gazebo (Harmonic), and a browser-based desktop via noVNC. Furthermore we are setting up a python environment to later work in for ROS nodes. These are developed locally using vs code and then deployed to the container.
 
 ### Overview
-• Base image: ros:jazzy-ros-base (multi-arch, runs natively on arm64/M-series)
-• Add-ons via apt: ros-jazzy-desktop-full, Gazebo Harmonic (gz), ROS↔Gazebo bridge (ros-jazzy-ros-gz)
-• GUI: Xfce + TigerVNC + noVNC (open in browser at http://localhost:6080)
-• Workspace mount: Host ros2_ws ↔ container /ws (two-way, live file updates)
+* Base image: ros:jazzy-ros-base (multi-arch, runs natively on arm64/M-series)
+* Add-ons via apt: ros-jazzy-desktop-full, Gazebo Harmonic (gz), ROS↔Gazebo bridge (ros-jazzy-ros-gz)
+* GUI: Xfce + TigerVNC + noVNC (open in browser at http://localhost:6080)
+* Workspace mount: Host ros2_ws ↔ container /ws (two-way, live file updates)
 
-### ````Repo layout
+### Repo layout
 
 ``Datatrain_ws/``
 ``├─ docker/``
@@ -21,18 +21,20 @@ This documents the reproducible Docker/Compose setup for our ROS 2 Jazzy develop
 
 Compose runs from Repo, if not form Datatrain_ws
 
-Build & run
+### Build & run
 
 From the repo root:
 
 1. build image
-docker compose -f Datatrain_ws/docker/docker-compose.yml build
+`docker compose -f Datatrain_ws/docker/docker-compose.yml build`
 
 2. start container (detached)
-docker compose -f Datatrain_ws/docker/docker-compose.yml up -d
+`docker compose -f Datatrain_ws/docker/docker-compose.yml up -d`
 
 3. open a shell inside
-docker compose -f Datatrain_ws/docker/docker-compose.yml exec sim bash
+`docker compose -f Datatrain_ws/docker/docker-compose.yml exec sim bash`
+***
+
 
 ⚠️ First-time only: set your VNC password
 
