@@ -40,30 +40,30 @@ timeframe and directly support the main research question.
 interacting with simple obstacles and environmental conditions (e.g., lighting or weather
 variations).
 
-* * Rationale: This forms the minimal virtual testbed necessary to evaluate perception logic
-* * without hardware dependencies.
+** Rationale: This forms the minimal virtual testbed necessary to evaluate perception logic
+** without hardware dependencies.
 
-* * Measurability: The framework supports at least two distinct environments and two obstacle
-* * types, detectable by at least two different sensor components.
+** Measurability: The framework supports at least two distinct environments and two obstacle
+** types, detectable by at least two different sensor components.
 
 2. Design a modular software architecture that allows the integration and configuration of
 multiple virtual sensors in a consistent and scalable way.
 
-* * Rationale: A modular structure ensures the framework can evolve as new sensing modalities
-* * are introduced in future research.
+** Rationale: A modular structure ensures the framework can evolve as new sensing modalities
+** are introduced in future research.
 
-* * Measurability: A concise user manual demonstrates how to adjust environment parameters,
-* * weather, and sensor placement or type without modifying the core code.
+** Measurability: A concise user manual demonstrates how to adjust environment parameters,
+** weather, and sensor placement or type without modifying the core code.
 
 3. Establish standardized data interfaces for sensor outputs, environment descriptions, and
 evaluation results.
 
-* * Rationale: Standardized data structures enable comparability between simulation runs and
-* * facilitate automated evaluation.
+** Rationale: Standardized data structures enable comparability between simulation runs and
+** facilitate automated evaluation.
 
-* * Measurability: The output data allows clear identification of whether, when, and where
-* * an object was detected, and can be easily exported or streamed in a consistent format for
-* * further analysis.
+** Measurability: The output data allows clear identification of whether, when, and where
+** an object was detected, and can be easily exported or streamed in a consistent format for
+** further analysis.
 
 ### 1.2.2 Soft Goals
 
