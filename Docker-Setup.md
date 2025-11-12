@@ -34,6 +34,7 @@ From the repo root:
 4. run vnc-start.sh (must be in container)
 
 5. To close docker compose -f Datatrain_ws/docker/docker-compose.yml down is enough
+6. You can work with docker compose start stop to have persistent vnc pwd
 
 
 ### ⚠️ First-time only: set your VNC password
