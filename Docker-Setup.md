@@ -29,7 +29,11 @@ From the repo root:
 
 2. start container (detached): `docker compose -f Datatrain_ws/docker/docker-compose.yml up -d`
 
-3. open a shell inside: `docker compose -f Datatrain_ws/docker/docker-compose.yml exec sim bash`
+3. open a shell inside: `docker compose -f Datatrain_ws/docker/docker-compose.yml exec bash`
+
+4. run vnc-start.sh (must be in container)
+
+5. To close docker compose -f Datatrain_ws/docker/docker-compose.yml down is enough
 
 
 ### ⚠️ First-time only: set your VNC password
