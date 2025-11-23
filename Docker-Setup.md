@@ -31,7 +31,7 @@ From the repo root:
 
 3. open a shell inside: `docker exec -it ros_gui bash`
 
-4. run vnc-start.sh (must be in container)
+4. run start-vnc.sh (must be in container)
 
 5. To close docker compose -f Datatrain_ws/docker/docker-compose.yml down is enough
 6. You can work with docker compose start stop to have persistent vnc pwd
