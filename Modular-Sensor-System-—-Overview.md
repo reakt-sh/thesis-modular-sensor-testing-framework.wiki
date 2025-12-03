@@ -53,9 +53,9 @@ A rectangular prism mounted on wheels.
 
 This allows us to define predictable, stable regions where sensors can be attached.
 
-⸻
 
-4. Sensor Mounting Regions
+
+## 4. Sensor Mounting Regions
 
 We identify four primary regions on the train where sensors make sense:
 * Front — forward-looking perception
@@ -85,7 +85,7 @@ This pattern gives:
 
 But for now, we keep the system simple and work with the four main regions.
 
-6. Sensor Configuration via YAML
+## 6. Sensor Configuration via YAML
 
 Sensors will be defined in a dedicated file:
 
@@ -112,7 +112,7 @@ sensors:
 
 This provides intuitive, human-readable configuration without touching SDF manually.
 
-7. Python Loader: Generating Sensor SDF Elements
+## 7. Python Loader: Generating Sensor SDF Elements
 
 A Python loader will:
 * Read the sensors.yaml file
@@ -124,7 +124,7 @@ A Python loader will:
 
 This decouples sensor logic from the base train model.
 
-8. Model Templates and Region Definitions
+## 8. Model Templates and Region Definitions
 
 The train model will contain template frames for each main region:
 
@@ -139,7 +139,7 @@ The Python loader attaches sensors relative to these frames.
 Later, subregions can be added easily by extending the template or defining them programmatically.
 
 
-9. Running the Full Example
+## 9. Running the Full Example
 
 The final pipeline becomes:
 1. User selects train + world via configure_gazebo.py
