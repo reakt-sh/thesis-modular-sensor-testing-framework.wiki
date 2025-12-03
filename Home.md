@@ -28,7 +28,7 @@ Jour fixe Montag 14:00
 - [[Proposal|Proposal]] 
 - [[literature-review|Literature Review]]
 - [[SIL  Umgebung fuer Datatrain |SIL--Umgebung-fuer-Datatrain]]
-- [[Die erste Sim Doku]]
+- [[Modularity Approach]]
 ---
 
 ## Project Overview
