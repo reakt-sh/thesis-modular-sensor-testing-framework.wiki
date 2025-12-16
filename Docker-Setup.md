@@ -82,4 +82,14 @@ Dev workflow (hot-reload behavior):
 
 ### Troubleshooting:
 * vncpasswd: command not found → apt install -y tigervnc-tools
-* Blank/no desktop in browser → ensure container exposes ports: 127.0.0.1:5901 and 127.0.0.1:6080, then browse http://localhost:6080/vnc.html	
+* Blank/no desktop in browser → ensure container exposes ports: 127.0.0.1:5901 and 127.0.0.1:6080, then browse http://localhost:6080/vnc.html
+
+### ROS -> Gazebo stuff
+
+ROS Flow: src/  →  build/  →  install/  →  runtime
+
+* `colcon build --symlink-install`  colcon is the build tool for ROS 2, it finds all ROS 2 packages in src/, builds them and installs the results into install/ With --symlink-install: install/ contains symbolic links pointing back to src/ Python files, launch files, YAML configs are used directly from source No rebuild needed for non-compiled changes
+* `source install/setup.bash` source executes a script in your current shell, modifying environment variables. These tell ROS where stuff is
+* `ros2 launch rail_demo world_spawn.launch.py`
+* `ros2 launch rail_demo train_spawn.launch.py`
+* `ros2 topic pub /model/train/cmd_vel geometry_msgs/msg/Twist "{linear: {x: 1.0}, angular: {z: 0.0}}"`	
