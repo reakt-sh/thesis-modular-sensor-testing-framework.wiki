@@ -6,7 +6,7 @@ Important Dates:
 Jour fixe Montag 14:00
 
 ### Präsentationen: 
-1.12.2025 15:00 19.01.2026 16:00
+1.12.2025 15:00 19.01.2026 11:30
 
 ### Writing: 
 * 16.01.2026: Submission of first draft chapters — Introduction, Related Work, and Deployment Setup.
